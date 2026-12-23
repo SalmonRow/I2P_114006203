@@ -122,6 +122,10 @@ class GameScene(Scene):
         if new_manager is not None:
             self.exit()
             self.game_manager = new_manager
+            # The UI and the battle scene hold on to the old game, so point them at the loaded one
+            from src.core.services import scene_manager
+            self.ui_manager = GameSceneUIManager(self)
+            scene_manager._scenes["battle"].game_manager = new_manager
             self.enter()
             self.current_overlay = None
             Logger.info(f"Game Loaded successfully")

@@ -4,35 +4,39 @@ Final Project Template for National Tsing Hua University Introduction to Program
 
 This Project is inspired by classic pokemon game
 
-## Setup Project
+## How to run it
 
-1. (Recommended) Install Python 3.12.x (We use 3.12.8) from the official Python website and create virtual environment
+You need **Python 3.12 or newer** from [python.org](https://www.python.org/downloads/) (older versions will not work) and an internet connection for the setup.
+
+1. Download the game: on the GitHub page click **Code > Download ZIP** and unzip it, or run
 
    ```bash
-   # On mac/linux
-   python3.12 -m venv venv
-   # or
+   git clone https://github.com/SalmonRow/I2P_114006203.git
+   ```
+
+2. Open a terminal **in the folder that contains `main.py`**.
+
+3. Set up (only the first time), then play:
+
+   **Windows**
+
+   ```powershell
+   py -m venv venv
+   venv\Scripts\python -m pip install -r requirements.txt
+   venv\Scripts\python main.py
+   ```
+
+   **Mac**
+
+   ```bash
    python3 -m venv venv
-   # On Windows
-   python -m venv venv
-   # or
-   py -3.12 -m venv venv
-
-   # On mac/linux
-   source venv/bin/activate
-   # On windows
-   Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
-   ./venv/Scripts/activate.bat
+   venv/bin/python -m pip install -r requirements.txt
+   venv/bin/python main.py
    ```
 
-2. (Required) Install the required libraries
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Run the game:
-   ```bash
-   python main.py
-   ```
+Next time, only the last line is needed. No server is needed to play alone.
+
+Controls: WASD or arrow keys to walk, Shift to run, F to interact or fight, M for the map, Space to leave a finished battle. Scroll with the mouse wheel in long lists.
 
 ## Run the program as a module
 
